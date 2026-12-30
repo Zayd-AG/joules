@@ -1,0 +1,134 @@
+== bench gemm_v0 size=2048
+[joules] measuring idle power for 3.0 s...
+[joules] gemm_v0  M=2048 N=2048 K=2048  mode=max
+  time/launch   45.0818 ms  (IQR 0.1489, CV 1.56%)
+  throughput    381.1 GFLOP/s
+  energy/launch 4.6317 J total, 2.8865 J dynamic  (CV 1.05%)
+  efficiency    3.71 GFLOP/J total, 5.95 GFLOP/J dynamic
+  power         avg 102.5 W, peak 103.6 W, idle 38.7 W
+  launches/trial 44, energy source: integrated power samples (sampled/counter = 0.694)
+== bench gemm_v1 size=2048
+[joules] measuring idle power for 3.0 s...
+[joules] gemm_v1  M=2048 N=2048 K=2048  mode=max
+  time/launch   5.5617 ms  (IQR 0.0233, CV 0.48%)
+  throughput    3088.9 GFLOP/s
+  energy/launch 1.2845 J total, 1.0609 J dynamic  (CV 0.32%)
+  efficiency    13.38 GFLOP/J total, 16.19 GFLOP/J dynamic
+  power         avg 230.8 W, peak 235.5 W, idle 40.0 W
+  launches/trial 356, energy source: integrated power samples (sampled/counter = 1.326)
+== bench gemm_v2 size=2048
+[joules] measuring idle power for 3.0 s...
+[joules] gemm_v2  M=2048 N=2048 K=2048  mode=max
+  time/launch   4.4287 ms  (IQR 0.0439, CV 0.60%)
+  throughput    3879.2 GFLOP/s
+  energy/launch 0.7983 J total, 0.6132 J dynamic  (CV 0.69%)
+  efficiency    21.52 GFLOP/J total, 28.02 GFLOP/J dynamic
+  power         avg 180.3 W, peak 181.7 W, idle 41.8 W
+  launches/trial 457, energy source: integrated power samples (sampled/counter = 1.080)
+== bench gemm_v3 size=2048
+[joules] measuring idle power for 3.0 s...
+[joules] gemm_v3  M=2048 N=2048 K=2048  mode=max
+  time/launch   1.5103 ms  (IQR 0.0006, CV 0.17%)
+  throughput    11375.0 GFLOP/s
+  energy/launch 0.3855 J total, 0.3212 J dynamic  (CV 0.55%)
+  efficiency    44.56 GFLOP/J total, 53.49 GFLOP/J dynamic
+  power         avg 255.3 W, peak 257.2 W, idle 42.6 W
+  launches/trial 1330, energy source: integrated power samples (sampled/counter = 1.369)
+== bench gemm_v4 size=2048
+[joules] measuring idle power for 3.0 s...
+[joules] gemm_v4  M=2048 N=2048 K=2048  mode=max
+  time/launch   1.3332 ms  (IQR 0.0013, CV 0.34%)
+  throughput    12885.8 GFLOP/s
+  energy/launch 0.2934 J total, 0.2370 J dynamic  (CV 0.34%)
+  efficiency    58.56 GFLOP/J total, 72.48 GFLOP/J dynamic
+  power         avg 220.1 W, peak 222.9 W, idle 42.3 W
+  launches/trial 1506, energy source: integrated power samples (sampled/counter = 1.218)
+== bench gemm_v5 size=2048
+[joules] measuring idle power for 3.0 s...
+[joules] gemm_v5  M=2048 N=2048 K=2048  mode=max
+  time/launch   0.7058 ms  (IQR 0.0006, CV 0.15%)
+  throughput    24341.1 GFLOP/s
+  energy/launch 0.2118 J total, 0.1817 J dynamic  (CV 0.18%)
+  efficiency    81.12 GFLOP/J total, 94.53 GFLOP/J dynamic
+  power         avg 300.1 W, peak 312.6 W, idle 42.5 W
+  launches/trial 2862, energy source: integrated power samples (sampled/counter = 1.504)
+== bench cublas size=2048
+[joules] measuring idle power for 3.0 s...
+[joules] cublas  M=2048 N=2048 K=2048  mode=max
+  time/launch   0.5887 ms  (IQR 0.0010, CV 0.13%)
+  throughput    29182.4 GFLOP/s
+  energy/launch 0.1766 J total, 0.1505 J dynamic  (CV 0.10%)
+  efficiency    97.26 GFLOP/J total, 114.14 GFLOP/J dynamic
+  power         avg 300.0 W, peak 309.2 W, idle 44.4 W
+  launches/trial 3428, energy source: integrated power samples (sampled/counter = 1.477)
+== bench gemm_v0 size=4096
+[joules] measuring idle power for 3.0 s...
+[joules] gemm_v0  M=4096 N=4096 K=4096  mode=max
+  time/launch   359.4663 ms  (IQR 0.0838, CV 0.01%)
+  throughput    382.3 GFLOP/s
+  energy/launch 46.5039 J total, 30.2442 J dynamic  (CV 0.03%)
+  efficiency    2.96 GFLOP/J total, 4.54 GFLOP/J dynamic
+  power         avg 129.4 W, peak 130.0 W, idle 45.2 W
+  launches/trial 6, energy source: integrated power samples (sampled/counter = 0.842)
+== bench gemm_v1 size=4096
+[joules] measuring idle power for 3.0 s...
+[joules] gemm_v1  M=4096 N=4096 K=4096  mode=max
+  time/launch   56.3766 ms  (IQR 0.1083, CV 0.11%)
+  throughput    2437.9 GFLOP/s
+  energy/launch 12.9937 J total, 10.6019 J dynamic  (CV 0.29%)
+  efficiency    10.58 GFLOP/J total, 12.96 GFLOP/J dynamic
+  power         avg 230.7 W, peak 232.6 W, idle 42.4 W
+  launches/trial 36, energy source: integrated power samples (sampled/counter = 1.246)
+== bench gemm_v2 size=4096
+[joules] measuring idle power for 3.0 s...
+[joules] gemm_v2  M=4096 N=4096 K=4096  mode=max
+  time/launch   40.3824 ms  (IQR 0.0020, CV 0.04%)
+  throughput    3403.4 GFLOP/s
+  energy/launch 7.9599 J total, 6.2449 J dynamic  (CV 0.28%)
+  efficiency    17.27 GFLOP/J total, 22.01 GFLOP/J dynamic
+  power         avg 197.1 W, peak 197.8 W, idle 42.5 W
+  launches/trial 50, energy source: integrated power samples (sampled/counter = 1.140)
+== bench gemm_v3 size=4096
+[joules] measuring idle power for 3.0 s...
+[joules] gemm_v3  M=4096 N=4096 K=4096  mode=max
+  time/launch   12.3395 ms  (IQR 0.0047, CV 0.05%)
+  throughput    11138.1 GFLOP/s
+  energy/launch 3.4763 J total, 2.9524 J dynamic  (CV 0.24%)
+  efficiency    39.54 GFLOP/J total, 46.55 GFLOP/J dynamic
+  power         avg 281.7 W, peak 284.2 W, idle 42.5 W
+  launches/trial 163, energy source: integrated power samples (sampled/counter = 1.403)
+== bench gemm_v4 size=4096
+[joules] measuring idle power for 3.0 s...
+[joules] gemm_v4  M=4096 N=4096 K=4096  mode=max
+  time/launch   15.4784 ms  (IQR 0.0117, CV 0.05%)
+  throughput    8879.4 GFLOP/s
+  energy/launch 3.3699 J total, 2.6969 J dynamic  (CV 0.36%)
+  efficiency    40.78 GFLOP/J total, 50.96 GFLOP/J dynamic
+  power         avg 217.8 W, peak 220.5 W, idle 43.5 W
+  launches/trial 130, energy source: integrated power samples (sampled/counter = 1.238)
+== bench gemm_v5 size=4096
+[joules] measuring idle power for 3.0 s...
+[joules] gemm_v5  M=4096 N=4096 K=4096  mode=max
+  time/launch   5.6759 ms  (IQR 0.0128, CV 0.16%)
+  throughput    24214.6 GFLOP/s
+  energy/launch 1.7032 J total, 1.4572 J dynamic  (CV 0.15%)
+  efficiency    80.69 GFLOP/J total, 94.32 GFLOP/J dynamic
+  power         avg 300.0 W, peak 314.5 W, idle 43.4 W
+  launches/trial 353, energy source: integrated power samples (sampled/counter = 1.481)
+== bench cublas size=4096
+[joules] measuring idle power for 3.0 s...
+[joules] cublas  M=4096 N=4096 K=4096  mode=max
+  time/launch   4.3636 ms  (IQR 0.0019, CV 0.14%)
+  throughput    31496.6 GFLOP/s
+  energy/launch 1.3092 J total, 1.1121 J dynamic  (CV 0.11%)
+  efficiency    104.98 GFLOP/J total, 123.58 GFLOP/J dynamic
+  power         avg 300.0 W, peak 315.3 W, idle 45.2 W
+  launches/trial 463, energy source: integrated power samples (sampled/counter = 1.572)
+== profile gemm_v0
+== profile gemm_v1
+== profile gemm_v2
+== profile gemm_v3
+== profile gemm_v4
+== profile gemm_v5
+== profile cublas
+done

@@ -1,0 +1,62 @@
+PASS   gemm_v0    M=64    N=64    K=64    a=1.0 b=0.0  max_rel_err=6.60e-07
+PASS   gemm_v1    M=64    N=64    K=64    a=1.0 b=0.0  max_rel_err=6.60e-07
+PASS   gemm_v2    M=64    N=64    K=64    a=1.0 b=0.0  max_rel_err=6.60e-07
+PASS   gemm_v3    M=64    N=64    K=64    a=1.0 b=0.0  max_rel_err=6.60e-07
+PASS   gemm_v4    M=64    N=64    K=64    a=1.0 b=0.0  max_rel_err=6.60e-07
+PASS   gemm_v5    M=64    N=64    K=64    a=1.0 b=0.0  max_rel_err=6.60e-07
+PASS   gemm_v0    M=1     N=1     K=1     a=1.0 b=0.0  max_rel_err=0.00e+00
+PASS   gemm_v1    M=1     N=1     K=1     a=1.0 b=0.0  max_rel_err=0.00e+00
+PASS   gemm_v2    M=1     N=1     K=1     a=1.0 b=0.0  max_rel_err=0.00e+00
+PASS   gemm_v3    M=1     N=1     K=1     a=1.0 b=0.0  max_rel_err=0.00e+00
+PASS   gemm_v4    M=1     N=1     K=1     a=1.0 b=0.0  max_rel_err=0.00e+00
+SKIP   gemm_v5    M=1     N=1     K=1     (shape unsupported)
+PASS   gemm_v0    M=1000  N=777   K=513   a=1.0 b=0.0  max_rel_err=1.20e-05
+PASS   gemm_v1    M=1000  N=777   K=513   a=1.0 b=0.0  max_rel_err=1.20e-05
+PASS   gemm_v2    M=1000  N=777   K=513   a=1.0 b=0.0  max_rel_err=1.20e-05
+PASS   gemm_v3    M=1000  N=777   K=513   a=1.0 b=0.0  max_rel_err=1.20e-05
+PASS   gemm_v4    M=1000  N=777   K=513   a=1.0 b=0.0  max_rel_err=1.20e-05
+SKIP   gemm_v5    M=1000  N=777   K=513   (shape unsupported)
+PASS   gemm_v0    M=33    N=65    K=17    a=1.0 b=0.0  max_rel_err=3.79e-07
+PASS   gemm_v1    M=33    N=65    K=17    a=1.0 b=0.0  max_rel_err=3.79e-07
+PASS   gemm_v2    M=33    N=65    K=17    a=1.0 b=0.0  max_rel_err=3.79e-07
+PASS   gemm_v3    M=33    N=65    K=17    a=1.0 b=0.0  max_rel_err=3.79e-07
+PASS   gemm_v4    M=33    N=65    K=17    a=1.0 b=0.0  max_rel_err=3.79e-07
+SKIP   gemm_v5    M=33    N=65    K=17    (shape unsupported)
+PASS   gemm_v0    M=512   N=256   K=1024  a=0.5 b=2.0  max_rel_err=1.32e-05
+PASS   gemm_v1    M=512   N=256   K=1024  a=0.5 b=2.0  max_rel_err=1.32e-05
+PASS   gemm_v2    M=512   N=256   K=1024  a=0.5 b=2.0  max_rel_err=1.32e-05
+PASS   gemm_v3    M=512   N=256   K=1024  a=0.5 b=2.0  max_rel_err=1.32e-05
+PASS   gemm_v4    M=512   N=256   K=1024  a=0.5 b=2.0  max_rel_err=1.32e-05
+PASS   gemm_v5    M=512   N=256   K=1024  a=0.5 b=2.0  max_rel_err=1.32e-05
+PASS   gemm_v0    M=1024  N=1024  K=1024  a=1.0 b=0.0  max_rel_err=2.47e-05
+PASS   gemm_v1    M=1024  N=1024  K=1024  a=1.0 b=0.0  max_rel_err=2.47e-05
+PASS   gemm_v2    M=1024  N=1024  K=1024  a=1.0 b=0.0  max_rel_err=2.47e-05
+PASS   gemm_v3    M=1024  N=1024  K=1024  a=1.0 b=0.0  max_rel_err=2.47e-05
+PASS   gemm_v4    M=1024  N=1024  K=1024  a=1.0 b=0.0  max_rel_err=2.47e-05
+PASS   gemm_v5    M=1024  N=1024  K=1024  a=1.0 b=0.0  max_rel_err=2.47e-05
+PASS   gemm_v0    M=2048  N=2048  K=2048  a=1.0 b=0.0  max_rel_err=4.70e-05
+PASS   gemm_v1    M=2048  N=2048  K=2048  a=1.0 b=0.0  max_rel_err=4.70e-05
+PASS   gemm_v2    M=2048  N=2048  K=2048  a=1.0 b=0.0  max_rel_err=4.70e-05
+PASS   gemm_v3    M=2048  N=2048  K=2048  a=1.0 b=0.0  max_rel_err=4.70e-05
+PASS   gemm_v4    M=2048  N=2048  K=2048  a=1.0 b=0.0  max_rel_err=4.70e-05
+PASS   gemm_v5    M=2048  N=2048  K=2048  a=1.0 b=0.0  max_rel_err=4.70e-05
+PASS   gemm_v0    M=1000  N=776   K=516   a=1.0 b=0.0  max_rel_err=1.27e-05
+PASS   gemm_v1    M=1000  N=776   K=516   a=1.0 b=0.0  max_rel_err=1.27e-05
+PASS   gemm_v2    M=1000  N=776   K=516   a=1.0 b=0.0  max_rel_err=1.27e-05
+PASS   gemm_v3    M=1000  N=776   K=516   a=1.0 b=0.0  max_rel_err=1.27e-05
+PASS   gemm_v4    M=1000  N=776   K=516   a=1.0 b=0.0  max_rel_err=1.27e-05
+PASS   gemm_v5    M=1000  N=776   K=516   a=1.0 b=0.0  max_rel_err=1.27e-05
+PASS   gemm_v0    M=1000  N=776   K=516   a=0.5 b=2.0  max_rel_err=6.86e-06
+PASS   gemm_v1    M=1000  N=776   K=516   a=0.5 b=2.0  max_rel_err=6.86e-06
+PASS   gemm_v2    M=1000  N=776   K=516   a=0.5 b=2.0  max_rel_err=6.86e-06
+PASS   gemm_v3    M=1000  N=776   K=516   a=0.5 b=2.0  max_rel_err=6.86e-06
+PASS   gemm_v4    M=1000  N=776   K=516   a=0.5 b=2.0  max_rel_err=6.86e-06
+PASS   gemm_v5    M=1000  N=776   K=516   a=0.5 b=2.0  max_rel_err=6.86e-06
+PASS   gemm_v0    M=4     N=4     K=4     a=1.0 b=0.0  max_rel_err=5.99e-08
+PASS   gemm_v1    M=4     N=4     K=4     a=1.0 b=0.0  max_rel_err=5.99e-08
+PASS   gemm_v2    M=4     N=4     K=4     a=1.0 b=0.0  max_rel_err=5.99e-08
+PASS   gemm_v3    M=4     N=4     K=4     a=1.0 b=0.0  max_rel_err=5.99e-08
+PASS   gemm_v4    M=4     N=4     K=4     a=1.0 b=0.0  max_rel_err=5.99e-08
+PASS   gemm_v5    M=4     N=4     K=4     a=1.0 b=0.0  max_rel_err=5.99e-08
+
+ALL PASSED (0 failures, 3 skipped for unsupported shape)
