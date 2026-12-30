@@ -1,0 +1,6 @@
+[ops] peak: 4 kernels, idle 43.2 W, background GPU use 0%
+  kernel                       shape                       time ms      GB/s   GFLOP/s         J       W    CV%
+  peak_copy                    n=134217728                  1.4434     743.9       0.0   0.21221   147.0   0.47
+  peak_fp32                    -                            0.2002       0.0   46920.3   0.05284   263.4   0.08
+  peak_fp16_tc                 -                            1.4845       0.0  101262.3   0.14742    99.3   0.23
+  peak_read                    n=134217728                  0.6561     818.3     204.6   0.09725   148.2   0.04

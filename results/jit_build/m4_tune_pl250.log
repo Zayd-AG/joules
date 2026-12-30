@@ -1,0 +1,146 @@
+[tune] 117 candidates (all), 4096x4096x4096, mode=pl250. Measuring idle power...
+[tune] idle 38.8 W, background GPU use 0%
+[tune] stage 1: screening all 117 configs (3x0.40w1.50 protocol)
+  [  1/117] gemm_v5b_64x64x16_4x4_g8              6.997 ms    19644 GFLOP/s   1.752 J   78.5 GFLOP/J 250.1 W
+  [  2/117] gemm_v5b_128x128x32_8x8_g8            6.058 ms    22686 GFLOP/s   1.517 J   90.6 GFLOP/J 250.1 W
+  [  3/117] gemm_v5_64x128x32_4x8                 8.244 ms    16672 GFLOP/s   2.063 J   66.6 GFLOP/J 250.1 W
+  [  4/117] gemm_v5_256x64x16_4x8                12.171 ms    11293 GFLOP/s   2.672 J   51.4 GFLOP/J 219.4 W
+  [  5/117] gemm_v5b_256x64x16_8x8_g8             6.929 ms    19834 GFLOP/s   1.755 J   78.3 GFLOP/J 249.8 W
+  [  6/117] gemm_v5_64x64x16_4x4                  8.249 ms    16662 GFLOP/s   2.063 J   66.6 GFLOP/J 250.0 W
+  [  7/117] gemm_v5b_128x128x8_8x8_g1             5.581 ms    24626 GFLOP/s   1.396 J   98.5 GFLOP/J 249.9 W
+  [  8/117] gemm_v5b_128x64x16_8x4_g8             5.838 ms    23542 GFLOP/s   1.460 J   94.1 GFLOP/J 250.0 W
+  [  9/117] gemm_v5b_64x256x32_8x8_g8             6.902 ms    19912 GFLOP/s   1.727 J   79.6 GFLOP/J 250.0 W
+  [ 10/117] gemm_v5b_128x128x32_8x4_g8            5.788 ms    23747 GFLOP/s   1.449 J   94.8 GFLOP/J 250.1 W
+  [ 11/117] gemm_v5b_64x64x16_4x8_g8              6.167 ms    22286 GFLOP/s   1.542 J   89.1 GFLOP/J 249.9 W
+  [ 12/117] gemm_v5_128x128x16_8x8               10.648 ms    12908 GFLOP/s   2.481 J   55.4 GFLOP/J 233.3 W
+  [ 13/117] gemm_v5b_64x128x32_4x4_g8             6.716 ms    20465 GFLOP/s   1.680 J   81.8 GFLOP/J 250.0 W
+  [ 14/117] gemm_v5_128x64x32_8x4                 6.999 ms    19637 GFLOP/s   1.752 J   78.4 GFLOP/J 250.2 W
+  [ 15/117] gemm_v5_64x256x32_8x8                 6.162 ms    22305 GFLOP/s   1.541 J   89.2 GFLOP/J 250.0 W
+  [ 16/117] gemm_v5b_64x64x32_4x8_g8              6.711 ms    20481 GFLOP/s   1.678 J   81.9 GFLOP/J 250.0 W
+  [ 17/117] gemm_v5_64x128x16_4x4                 8.054 ms    17064 GFLOP/s   2.013 J   68.3 GFLOP/J 250.2 W
+  [ 18/117] gemm_v5_128x64x32_4x4                 8.146 ms    16872 GFLOP/s   2.039 J   67.4 GFLOP/J 250.3 W
+  [ 19/117] gemm_v5b_64x256x32_8x4_g8             6.966 ms    19730 GFLOP/s   1.743 J   78.8 GFLOP/J 250.0 W
+  [ 20/117] gemm_v5b_256x128x16_8x8_g8            6.140 ms    22386 GFLOP/s   1.535 J   89.5 GFLOP/J 250.0 W
+  [ 21/117] gemm_v5_128x64x16_4x4                 8.245 ms    16670 GFLOP/s   2.063 J   66.6 GFLOP/J 250.0 W
+  [ 22/117] gemm_v5b_64x128x8_8x8_g8              5.948 ms    23106 GFLOP/s   1.488 J   92.4 GFLOP/J 250.0 W
+  [ 23/117] gemm_v5_64x256x8_8x8                 14.599 ms     9414 GFLOP/s   2.650 J   51.9 GFLOP/J 181.4 W
+  [ 24/117] gemm_v5b_64x128x32_8x4_g8             6.231 ms    22059 GFLOP/s   1.559 J   88.1 GFLOP/J 250.2 W
+  [ 25/117] gemm_v5b_128x128x32_4x8_g8            6.154 ms    22334 GFLOP/s   1.540 J   89.2 GFLOP/J 250.1 W
+  [ 26/117] gemm_v5b_128x128x16_8x4_g8            6.574 ms    20905 GFLOP/s   1.644 J   83.6 GFLOP/J 250.0 W
+  [ 27/117] gemm_v5_128x64x32_4x8                 9.127 ms    15058 GFLOP/s   2.283 J   60.2 GFLOP/J 250.0 W
+  [ 28/117] gemm_v5_256x64x32_8x8                 6.879 ms    19980 GFLOP/s   1.720 J   79.9 GFLOP/J 250.0 W
+  [ 29/117] gemm_v5b_64x256x32_4x8_g8             7.032 ms    19545 GFLOP/s   1.759 J   78.1 GFLOP/J 250.1 W
+  [ 30/117] gemm_v5b_64x64x16_8x4_g8              5.977 ms    22996 GFLOP/s   1.495 J   92.0 GFLOP/J 249.9 W
+  [ 31/117] gemm_v5b_256x64x32_8x4_g8             6.270 ms    21920 GFLOP/s   1.568 J   87.6 GFLOP/J 250.0 W
+  [ 32/117] gemm_v5b_64x64x8_8x8_g8               6.018 ms    22837 GFLOP/s   1.506 J   91.3 GFLOP/J 250.0 W
+  [ 33/117] gemm_v5b_256x64x32_4x8_g8             6.577 ms    20898 GFLOP/s   1.644 J   83.6 GFLOP/J 250.0 W
+  [ 34/117] gemm_v5_128x64x16_8x4                 8.018 ms    17142 GFLOP/s   2.005 J   68.5 GFLOP/J 250.2 W
+  [ 35/117] gemm_v5_256x64x8_8x4                 12.077 ms    11380 GFLOP/s   2.617 J   52.5 GFLOP/J 217.1 W
+  [ 36/117] gemm_v5b_64x64x32_8x4_g8              6.681 ms    20570 GFLOP/s   1.671 J   82.2 GFLOP/J 250.0 W
+  [ 37/117] gemm_v5_256x128x8_8x8                 8.700 ms    15798 GFLOP/s   2.183 J   62.9 GFLOP/J 250.3 W
+  [ 38/117] gemm_v5_64x128x8_8x8                  9.996 ms    13749 GFLOP/s   2.436 J   56.4 GFLOP/J 242.4 W
+  [ 39/117] gemm_v5_64x64x8_8x4                   7.321 ms    18773 GFLOP/s   1.832 J   75.0 GFLOP/J 250.0 W
+  [ 40/117] gemm_v5b_64x64x8_4x8_g8               6.532 ms    21041 GFLOP/s   1.635 J   84.1 GFLOP/J 250.0 W
+  [ 41/117] gemm_v5_64x64x16_8x4                  7.141 ms    19247 GFLOP/s   1.786 J   77.0 GFLOP/J 250.0 W
+  [ 42/117] gemm_v5b_256x128x32_8x8_g8            6.459 ms    21279 GFLOP/s   1.617 J   85.0 GFLOP/J 250.2 W
+  [ 43/117] gemm_v5_64x64x32_8x4                  7.269 ms    18908 GFLOP/s   1.818 J   75.6 GFLOP/J 250.0 W
+  [ 44/117] gemm_v5_128x64x8_4x4                 11.041 ms    12448 GFLOP/s   2.763 J   49.7 GFLOP/J 250.3 W
+  [ 45/117] gemm_v5_64x64x32_4x4                  8.245 ms    16669 GFLOP/s   2.062 J   66.7 GFLOP/J 250.0 W
+  [ 46/117] gemm_v5_64x128x16_4x8                10.246 ms    13414 GFLOP/s   2.562 J   53.6 GFLOP/J 250.0 W
+  [ 47/117] gemm_v5_64x256x16_8x4                10.714 ms    12828 GFLOP/s   2.684 J   51.2 GFLOP/J 250.4 W
+  [ 48/117] gemm_v5_128x128x32_8x8                7.226 ms    19021 GFLOP/s   1.807 J   76.1 GFLOP/J 250.0 W
+  [ 49/117] gemm_v5_128x256x32_8x8                6.847 ms    20073 GFLOP/s   1.711 J   80.3 GFLOP/J 250.1 W
+  [ 50/117] gemm_v5b_128x64x16_8x8_g8             5.766 ms    23837 GFLOP/s   1.442 J   95.3 GFLOP/J 250.0 W
+  [ 51/117] gemm_v5b_128x128x8_8x8_g8             5.451 ms    25214 GFLOP/s   1.364 J  100.8 GFLOP/J 250.0 W
+  [ 52/117] gemm_v5_64x64x8_4x8                   9.036 ms    15210 GFLOP/s   2.260 J   60.8 GFLOP/J 250.0 W
+  [ 53/117] gemm_v5_64x128x8_8x4                  9.669 ms    14214 GFLOP/s   2.418 J   56.8 GFLOP/J 250.0 W
+  [ 54/117] gemm_v5_128x64x8_8x8                 10.163 ms    13523 GFLOP/s   2.414 J   56.9 GFLOP/J 237.3 W
+  [ 55/117] gemm_v5b_64x128x16_8x4_g8             5.753 ms    23890 GFLOP/s   1.438 J   95.6 GFLOP/J 250.1 W
+  [ 56/117] gemm_v5_64x256x8_4x8                 14.585 ms     9424 GFLOP/s   2.850 J   48.2 GFLOP/J 195.2 W
+  [ 57/117] gemm_v5_64x64x16_4x8                  8.848 ms    15532 GFLOP/s   2.214 J   62.1 GFLOP/J 250.1 W
+  [ 58/117] gemm_v5b_64x256x16_8x8_g8             6.548 ms    20991 GFLOP/s   1.637 J   83.9 GFLOP/J 250.0 W
+  [ 59/117] gemm_v5_256x64x32_4x8                10.026 ms    13708 GFLOP/s   2.509 J   54.8 GFLOP/J 250.1 W
+  [ 60/117] gemm_v5_64x64x8_8x8                  11.569 ms    11879 GFLOP/s   2.740 J   50.2 GFLOP/J 236.7 W
+  [ 61/117] gemm_v5b_64x128x16_8x8_g8             5.647 ms    24339 GFLOP/s   1.412 J   97.3 GFLOP/J 250.0 W
+  [ 62/117] gemm_v5_128x64x8_4x8                 11.531 ms    11919 GFLOP/s   2.741 J   50.1 GFLOP/J 237.3 W
+  [ 63/117] gemm_v5b_64x64x32_8x8_g8              7.842 ms    17526 GFLOP/s   1.962 J   70.1 GFLOP/J 250.1 W
+  [ 64/117] gemm_v5_128x64x16_8x8                 8.244 ms    16671 GFLOP/s   2.061 J   66.7 GFLOP/J 250.0 W
+  [ 65/117] gemm_v5_256x64x8_8x8                 14.619 ms     9401 GFLOP/s   2.677 J   51.3 GFLOP/J 183.1 W
+  [ 66/117] gemm_v5b_256x64x32_8x8_g8             6.468 ms    21249 GFLOP/s   1.618 J   84.9 GFLOP/J 250.1 W
+  [ 67/117] gemm_v5_64x128x16_8x8                 8.288 ms    16583 GFLOP/s   2.072 J   66.3 GFLOP/J 250.0 W
+  [ 68/117] gemm_v5_128x128x8_4x8                14.595 ms     9417 GFLOP/s   2.748 J   50.0 GFLOP/J 188.2 W
+  [ 69/117] gemm_v5_64x128x8_4x4                 10.815 ms    12709 GFLOP/s   2.697 J   51.0 GFLOP/J 249.3 W
+  [ 70/117] gemm_v5_128x64x8_8x4                  9.943 ms    13823 GFLOP/s   2.488 J   55.2 GFLOP/J 250.0 W
+  [ 71/117] gemm_v5b_64x128x32_8x8_g8             6.235 ms    22043 GFLOP/s   1.561 J   88.1 GFLOP/J 250.1 W
+  [ 72/117] gemm_v5b_64x64x16_8x8_g8              6.609 ms    20797 GFLOP/s   1.653 J   83.1 GFLOP/J 250.0 W
+  [ 73/117] gemm_v5b_128x64x32_4x4_g8             6.897 ms    19926 GFLOP/s   1.725 J   79.7 GFLOP/J 250.0 W
+  [ 74/117] gemm_v5_128x128x16_8x4                9.473 ms    14508 GFLOP/s   2.369 J   58.0 GFLOP/J 250.0 W
+  [ 75/117] gemm_v5_64x256x16_4x8                11.895 ms    11555 GFLOP/s   2.814 J   48.8 GFLOP/J 236.5 W
+  [ 76/117] gemm_v5_256x128x16_8x8                7.835 ms    17542 GFLOP/s   1.958 J   70.2 GFLOP/J 250.3 W
+  [ 77/117] gemm_v5_64x128x16_8x4                 8.260 ms    16639 GFLOP/s   2.066 J   66.5 GFLOP/J 250.0 W
+  [ 78/117] gemm_v5_64x128x32_4x4                 7.479 ms    18376 GFLOP/s   1.871 J   73.5 GFLOP/J 250.0 W
+  [ 79/117] gemm_v5_256x64x16_8x8                 8.629 ms    15927 GFLOP/s   2.157 J   63.7 GFLOP/J 249.9 W
+  [ 80/117] gemm_v5_128x64x32_8x8                 7.542 ms    18222 GFLOP/s   1.887 J   72.8 GFLOP/J 250.1 W
+  [ 81/117] gemm_v5_64x256x32_8x4                 7.684 ms    17885 GFLOP/s   1.921 J   71.6 GFLOP/J 249.9 W
+  [ 82/117] gemm_v5_64x64x32_4x8                  9.382 ms    14649 GFLOP/s   2.346 J   58.6 GFLOP/J 250.1 W
+  [ 83/117] gemm_v5_128x128x32_4x8               10.233 ms    13431 GFLOP/s   2.460 J   55.9 GFLOP/J 240.3 W
+  [ 84/117] gemm_v5b_64x128x32_4x8_g8             6.341 ms    21675 GFLOP/s   1.587 J   86.6 GFLOP/J 250.0 W
+  [ 85/117] gemm_v5_128x256x16_8x8                7.825 ms    17564 GFLOP/s   1.956 J   70.2 GFLOP/J 249.9 W
+  [ 86/117] gemm_v5b_128x64x32_4x8_g8             7.406 ms    18557 GFLOP/s   1.855 J   74.1 GFLOP/J 250.1 W
+  [ 87/117] gemm_v5b_128x128x16_8x8_g8            5.714 ms    24051 GFLOP/s   1.430 J   96.1 GFLOP/J 250.1 W
+  [ 88/117] gemm_v5b_128x64x32_8x4_g8             7.183 ms    19133 GFLOP/s   1.797 J   76.5 GFLOP/J 250.0 W
+  [ 89/117] gemm_v5_64x64x32_8x8                  7.062 ms    19462 GFLOP/s   1.766 J   77.8 GFLOP/J 249.9 W
+  [ 90/117] gemm_v5b_128x256x16_8x8_g8            5.582 ms    24620 GFLOP/s   1.396 J   98.4 GFLOP/J 249.9 W
+  [ 91/117] gemm_v5_128x64x16_4x8                 9.960 ms    13800 GFLOP/s   2.489 J   55.2 GFLOP/J 250.0 W
+  [ 92/117] gemm_v5b_128x128x16_4x8_g8            6.766 ms    20314 GFLOP/s   1.692 J   81.2 GFLOP/J 250.0 W
+  [ 93/117] gemm_v5_64x256x32_4x8                 9.779 ms    14054 GFLOP/s   2.433 J   56.5 GFLOP/J 249.5 W
+  [ 94/117] gemm_v5b_64x128x16_4x8_g8             6.305 ms    21800 GFLOP/s   1.577 J   87.2 GFLOP/J 250.1 W
+  [ 95/117] gemm_v5b_64x64x8_8x4_g8               6.314 ms    21769 GFLOP/s   1.580 J   87.0 GFLOP/J 250.0 W
+  [ 96/117] gemm_v5_64x256x16_8x8                 8.602 ms    15978 GFLOP/s   2.150 J   63.9 GFLOP/J 249.9 W
+  [ 97/117] gemm_v5_64x128x32_8x4                 6.364 ms    21597 GFLOP/s   1.593 J   86.3 GFLOP/J 250.0 W
+  [ 98/117] gemm_v5_128x128x32_8x4                8.030 ms    17115 GFLOP/s   2.008 J   68.5 GFLOP/J 249.9 W
+  [ 99/117] gemm_v5_64x64x16_8x8                  7.508 ms    18306 GFLOP/s   1.878 J   73.2 GFLOP/J 250.0 W
+  [100/117] gemm_v5_128x256x8_8x8                 8.601 ms    15979 GFLOP/s   2.152 J   63.9 GFLOP/J 249.9 W
+  [101/117] gemm_v5b_128x64x8_8x8_g8              5.939 ms    23140 GFLOP/s   1.486 J   92.5 GFLOP/J 250.1 W
+  [102/117] gemm_v5_128x128x16_4x8               10.635 ms    12923 GFLOP/s   2.603 J   52.8 GFLOP/J 244.3 W
+  [103/117] gemm_v5b_128x128x16_8x8_g1            5.791 ms    23735 GFLOP/s   1.448 J   94.9 GFLOP/J 250.0 W
+  [104/117] gemm_v5b_128x64x32_8x8_g8             6.382 ms    21537 GFLOP/s   1.595 J   86.2 GFLOP/J 250.1 W
+  [105/117] gemm_v5_128x128x8_8x4                11.677 ms    11770 GFLOP/s   2.482 J   55.4 GFLOP/J 212.8 W
+  [106/117] gemm_v5_64x128x32_8x8                 7.294 ms    18843 GFLOP/s   1.824 J   75.3 GFLOP/J 249.9 W
+  [107/117] gemm_v5_256x64x8_4x8                 14.617 ms     9403 GFLOP/s   2.900 J   47.4 GFLOP/J 198.6 W
+  [108/117] gemm_v5b_64x64x32_4x4_g8              7.152 ms    19218 GFLOP/s   1.789 J   76.8 GFLOP/J 250.0 W
+  [109/117] gemm_v5b_128x64x16_4x8_g8             6.332 ms    21705 GFLOP/s   1.584 J   86.8 GFLOP/J 250.0 W
+  [110/117] gemm_v5_64x256x8_8x4                 11.494 ms    11958 GFLOP/s   2.480 J   55.4 GFLOP/J 215.7 W
+  [111/117] gemm_v5_256x64x32_8x4                 8.140 ms    16884 GFLOP/s   2.036 J   67.5 GFLOP/J 250.0 W
+  [112/117] gemm_v5_64x64x8_4x4                   9.882 ms    13907 GFLOP/s   2.471 J   55.6 GFLOP/J 250.0 W
+  [113/117] gemm_v5b_128x256x32_8x8_g8            6.336 ms    21690 GFLOP/s   1.584 J   86.7 GFLOP/J 250.0 W
+  [114/117] gemm_v5_64x128x8_4x8                 11.365 ms    12094 GFLOP/s   2.728 J   50.4 GFLOP/J 239.8 W
+  [115/117] gemm_v5_256x64x16_8x4                11.021 ms    12471 GFLOP/s   2.720 J   50.5 GFLOP/J 246.7 W
+  [116/117] gemm_v5_256x128x32_8x8                7.020 ms    19578 GFLOP/s   1.755 J   78.3 GFLOP/J 250.0 W
+  [117/117] gemm_v5_128x128x8_8x8                11.634 ms    11813 GFLOP/s   2.402 J   57.2 GFLOP/J 206.3 W
+[tune] stage 1 done in 348 s: 117 screened, 0 failed. Stage 2: confirming 7 finalists + 2 baselines (5x2.00 protocol)
+  [  1/7] gemm_v5_64x256x8_4x8                 14.591 ms     9420 GFLOP/s   2.851 J   48.2 GFLOP/J 195.4 W
+  [  2/7] gemm_v5_64x256x8_8x8                 14.593 ms     9418 GFLOP/s   2.659 J   51.7 GFLOP/J 182.2 W
+  [  3/7] gemm_v5_128x128x8_4x8                14.596 ms     9416 GFLOP/s   2.731 J   50.3 GFLOP/J 187.1 W
+  [  4/7] gemm_v5_128x128x8_8x8                11.629 ms    11819 GFLOP/s   2.379 J   57.8 GFLOP/J 204.5 W
+  [  5/7] gemm_v5b_128x128x8_8x8_g8             5.449 ms    25222 GFLOP/s   1.363 J  100.9 GFLOP/J 250.0 W
+  [  6/7] gemm_v5b_128x256x16_8x8_g8            5.594 ms    24568 GFLOP/s   1.399 J   98.2 GFLOP/J 250.0 W
+  [  7/7] gemm_v5b_128x128x8_8x8_g1             5.680 ms    24197 GFLOP/s   1.420 J   96.8 GFLOP/J 250.0 W
+  [  1/2] gemm_v5                              11.636 ms    11812 GFLOP/s   2.405 J   57.1 GFLOP/J 206.7 W
+  [  2/2] cublas                                4.670 ms    29430 GFLOP/s   1.168 J  117.7 GFLOP/J 250.0 W
+
+[tune] confirmed results (5x2.00), idle 38.8 W -> 45.6 W at end
+  kernel                                    ms   GFLOP/s        J  GFLOP/J       W  regs  occ  flags
+  cublas                                 4.670     29430   1.1677    117.7   250.0     0    0%  baseline
+  gemm_v5b_128x128x8_8x8_g8              5.449     25222   1.3626    100.9   250.0   128   33%  pareto [time] [energy] [edp] 
+  gemm_v5b_128x256x16_8x8_g8             5.594     24568   1.3989     98.2   250.0   128   33%  
+  gemm_v5b_128x128x8_8x8_g1              5.680     24197   1.4200     96.8   250.0   128   33%  
+  gemm_v5_128x128x8_8x8                 11.629     11819   2.3788     57.8   204.5   141   17%  
+  gemm_v5                               11.636     11812   2.4051     57.1   206.7     0    0%  baseline
+  gemm_v5_64x256x8_4x8                  14.591      9420   2.8510     48.2   195.4    93   33%  [cap] 
+  gemm_v5_64x256x8_8x8                  14.593      9418   2.6593     51.7   182.2   141   17%  
+  gemm_v5_128x128x8_4x8                 14.596      9416   2.7314     50.3   187.1    93   33%  
+
+[tune] winners: time=gemm_v5b_128x128x8_8x8_g8  energy=gemm_v5b_128x128x8_8x8_g8  edp=gemm_v5b_128x128x8_8x8_g8  throughput@cap=gemm_v5_64x256x8_4x8
+[tune] time-optimal and energy-optimal configs COINCIDE.
+[tune] wrote results/tune_all_4096x4096x4096_pl250.csv

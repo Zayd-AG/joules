@@ -1,0 +1,5 @@
+[ops] layer: 3 kernels, idle 36.0 W, background GPU use 0%
+  kernel                       shape                       time ms      GB/s   GFLOP/s         J       W    CV%
+  layer_ours                   llama7b_T2048               15.9811       0.0   54019.4   2.06224   129.0   0.03
+  layer_cublas_flash           llama7b_T2048               14.0296       0.0   61533.4   1.96709   140.2   0.02
+  layer_cublas_unfused         llama7b_T2048               16.4734       0.0   52405.1   2.40122   145.8   0.05

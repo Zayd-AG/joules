@@ -1,0 +1,8 @@
+[ops] attn: 6 kernels, idle 35.7 W, background GPU use 0%
+  kernel                       shape                       time ms      GB/s   GFLOP/s         J       W    CV%
+  attn_unfused                 bh32_s1024_d128_causal       0.7790      43.1   11026.6   0.13412   172.1   0.02
+  attn_flash                   bh32_s1024_d128_causal       0.2221     151.1   38680.1   0.02356   106.1   0.08
+  attn_unfused                 bh32_s2048_d128_causal       3.2007      21.0   10735.2   0.53889   168.4   0.01
+  attn_flash                   bh32_s2048_d128_causal       0.7624      88.0   45070.2   0.09629   126.3   0.01
+  attn_unfused                 bh32_s4096_d128_causal      15.5257       8.6    8852.4   2.41268   155.4   0.00
+  attn_flash                   bh32_s4096_d128_causal       2.7881      48.1   49295.2   0.35288   126.5   0.01

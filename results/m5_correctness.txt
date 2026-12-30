@@ -1,0 +1,87 @@
+PASS   reduce_r0_b128         n=16777216  got=2828.626953 ref=2828.626930 rel_err=2.70e-12
+PASS   reduce_r1_b128         n=16777216  got=2828.626953 ref=2828.626930 rel_err=2.70e-12
+PASS   reduce_r2_b128         n=16777216  got=2828.626709 ref=2828.626930 rel_err=2.64e-11
+PASS   reduce_r3_b128         n=16777216  got=2828.627197 ref=2828.626930 rel_err=3.18e-11
+PASS   reduce_r0_b256         n=16777216  got=2828.626953 ref=2828.626930 rel_err=2.70e-12
+PASS   reduce_r1_b256         n=16777216  got=2828.626709 ref=2828.626930 rel_err=2.64e-11
+PASS   reduce_r2_b256         n=16777216  got=2828.626709 ref=2828.626930 rel_err=2.64e-11
+PASS   reduce_r3_b256         n=16777216  got=2828.626953 ref=2828.626930 rel_err=2.70e-12
+PASS   reduce_r0_b512         n=16777216  got=2828.626953 ref=2828.626930 rel_err=2.70e-12
+PASS   reduce_r1_b512         n=16777216  got=2828.626709 ref=2828.626930 rel_err=2.64e-11
+PASS   reduce_r2_b512         n=16777216  got=2828.626953 ref=2828.626930 rel_err=2.70e-12
+PASS   reduce_r3_b512         n=16777216  got=2828.626953 ref=2828.626930 rel_err=2.70e-12
+PASS   reduce_r4_b128_e4      n=16777216  got=2828.628174 ref=2828.626930 rel_err=1.48e-10
+PASS   reduce_r4_b256_e2      n=16777216  got=2828.626221 ref=2828.626930 rel_err=8.46e-11
+PASS   reduce_r4_b256_e4      n=16777216  got=2828.624268 ref=2828.626930 rel_err=3.17e-10
+PASS   reduce_r4_b256_e8      n=16777216  got=2828.627441 ref=2828.626930 rel_err=6.09e-11
+PASS   reduce_r4_b512_e4      n=16777216  got=2828.629395 ref=2828.626930 rel_err=2.94e-10
+PASS   softmax_s0_naive       4096x1024 (|x|<=8) worst=0.009 of tolerance
+PASS   softmax_s1_w1          4096x1024 (|x|<=8) worst=0.001 of tolerance
+PASS   softmax_s2_w1          4096x1024 (|x|<=8) worst=0.001 of tolerance
+PASS   softmax_s3_w1          4096x1024 (|x|<=8) worst=0.001 of tolerance
+PASS   softmax_s1_w4          4096x1024 (|x|<=8) worst=0.001 of tolerance
+PASS   softmax_s2_w4          4096x1024 (|x|<=8) worst=0.001 of tolerance
+PASS   softmax_s3_w4          4096x1024 (|x|<=8) worst=0.001 of tolerance
+PASS   softmax_s1_w8          4096x1024 (|x|<=8) worst=0.001 of tolerance
+PASS   softmax_s2_w8          4096x1024 (|x|<=8) worst=0.001 of tolerance
+PASS   softmax_s3_w8          4096x1024 (|x|<=8) worst=0.001 of tolerance
+PASS   hgemm_v6a_wmma               256x256x256 vs CPU  err/sum|ab|=2.50e-07
+PASS   hgemm_v6_128x128_w64x32_s3   256x256x256 vs CPU  err/sum|ab|=2.50e-07
+PASS   hgemm_v6_128x128_w64x64_s3   256x256x256 vs CPU  err/sum|ab|=2.50e-07
+PASS   hgemm_v6_128x128_w64x32_s4   256x256x256 vs CPU  err/sum|ab|=2.50e-07
+PASS   hgemm_v6_128x256_w64x64_s3   256x256x256 vs CPU  err/sum|ab|=2.50e-07
+PASS   hgemm_v6_256x128_w64x64_s3   256x256x256 vs CPU  err/sum|ab|=2.50e-07
+PASS   hgemm_v6_64x128_w32x64_s4    256x256x256 vs CPU  err/sum|ab|=2.50e-07
+PASS   hgemm_v6_64x64_w32x32_s4     256x256x256 vs CPU  err/sum|ab|=2.50e-07
+PASS   cublas_hgemm                 256x256x256 vs CPU  err/sum|ab|=6.94e-08
+PASS   hgemm_v6a_wmma               128x512x96 vs CPU  err/sum|ab|=1.47e-07
+PASS   hgemm_v6_128x128_w64x32_s3   128x512x96 vs CPU  err/sum|ab|=1.47e-07
+PASS   hgemm_v6_128x128_w64x64_s3   128x512x96 vs CPU  err/sum|ab|=1.47e-07
+PASS   hgemm_v6_128x128_w64x32_s4   128x512x96 vs CPU  err/sum|ab|=1.47e-07
+PASS   hgemm_v6_128x256_w64x64_s3   128x512x96 vs CPU  err/sum|ab|=1.47e-07
+PASS   hgemm_v6_64x128_w32x64_s4    128x512x96 vs CPU  err/sum|ab|=1.47e-07
+PASS   hgemm_v6_64x64_w32x32_s4     128x512x96 vs CPU  err/sum|ab|=1.47e-07
+PASS   cublas_hgemm                 128x512x96 vs CPU  err/sum|ab|=6.94e-08
+PASS   hgemm_v6a_wmma               512x256x1024 vs CPU  err/sum|ab|=2.96e-07
+PASS   hgemm_v6_128x128_w64x32_s3   512x256x1024 vs CPU  err/sum|ab|=2.96e-07
+PASS   hgemm_v6_128x128_w64x64_s3   512x256x1024 vs CPU  err/sum|ab|=2.96e-07
+PASS   hgemm_v6_128x128_w64x32_s4   512x256x1024 vs CPU  err/sum|ab|=2.96e-07
+PASS   hgemm_v6_128x256_w64x64_s3   512x256x1024 vs CPU  err/sum|ab|=2.96e-07
+PASS   hgemm_v6_256x128_w64x64_s3   512x256x1024 vs CPU  err/sum|ab|=2.96e-07
+PASS   hgemm_v6_64x128_w32x64_s4    512x256x1024 vs CPU  err/sum|ab|=2.96e-07
+PASS   hgemm_v6_64x64_w32x32_s4     512x256x1024 vs CPU  err/sum|ab|=2.96e-07
+PASS   cublas_hgemm                 512x256x1024 vs CPU  err/sum|ab|=1.18e-07
+PASS   hgemm_v6a_wmma               4096x4096x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_128x128_w64x32_s3   4096x4096x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_128x128_w64x64_s3   4096x4096x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_128x128_w64x32_s4   4096x4096x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_128x256_w64x64_s3   4096x4096x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_256x128_w64x64_s3   4096x4096x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_64x128_w32x64_s4    4096x4096x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_64x64_w32x32_s4     4096x4096x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6a_wmma               2048x11008x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_128x128_w64x32_s3   2048x11008x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_128x128_w64x64_s3   2048x11008x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_128x128_w64x32_s4   2048x11008x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_128x256_w64x64_s3   2048x11008x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_256x128_w64x64_s3   2048x11008x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_64x128_w32x64_s4    2048x11008x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   hgemm_v6_64x64_w32x32_s4     2048x11008x4096 vs cuBLAS  err/sum|ab|=0.00e+00
+PASS   attn_naive     BH=2 S=128   D=64  full      vs CPU    max_abs_err=2.42e-04
+PASS   attn_unfused   BH=2 S=128   D=64  full      vs CPU    max_abs_err=2.42e-04
+PASS   attn_flash     BH=2 S=128   D=64  full      vs CPU    max_abs_err=2.46e-04
+PASS   attn_naive     BH=2 S=128   D=64  causal    vs CPU    max_abs_err=4.80e-04
+PASS   attn_unfused   BH=2 S=128   D=64  causal    vs CPU    max_abs_err=4.80e-04
+PASS   attn_flash     BH=2 S=128   D=64  causal    vs CPU    max_abs_err=2.86e-04
+PASS   attn_naive     BH=2 S=192   D=128 full      vs CPU    max_abs_err=2.42e-04
+PASS   attn_unfused   BH=2 S=192   D=128 full      vs CPU    max_abs_err=2.42e-04
+PASS   attn_flash     BH=2 S=192   D=128 full      vs CPU    max_abs_err=1.56e-04
+PASS   attn_naive     BH=2 S=192   D=128 causal    vs CPU    max_abs_err=4.57e-04
+PASS   attn_unfused   BH=2 S=192   D=128 causal    vs CPU    max_abs_err=4.57e-04
+PASS   attn_flash     BH=2 S=192   D=128 causal    vs CPU    max_abs_err=3.33e-04
+PASS   attn_unfused   BH=8 S=1024  D=128 causal    vs naive  max_abs_err=2.44e-04
+PASS   attn_flash     BH=8 S=1024  D=128 causal    vs naive  max_abs_err=4.88e-04
+PASS   attn_unfused   BH=4 S=2048  D=64  full      vs naive  max_abs_err=6.10e-05
+PASS   attn_flash     BH=4 S=2048  D=64  full      vs naive  max_abs_err=1.22e-04
+
+ALL PASSED (197 passed, 0 failed, 11 skipped for unsupported shape)
