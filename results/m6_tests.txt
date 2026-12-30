@@ -1,0 +1,20 @@
+PASS  three small allocs share one 2 MiB segment
+PASS  blocks are carved contiguously, sizes rounded to 512 B
+PASS  best fit reuses the freed 4 KiB hole
+PASS  freed blocks coalesce back into one segment
+PASS  large segment tail (>= 1 MiB) is split
+PASS  empty_cache releases every free segment
+PASS  same-stream free -> immediate reuse, no cudaMalloc
+PASS  record_stream: block held back while s2 uses it, copy uncorrupted
+PASS  held-back block returns once s2's event completes
+      (control without record_stream: reused=yes, corrupted 1048576 of 1048576 values)
+PASS  control: without record_stream the block is reused and the copy corrupted
+PASS  OOM: cached segment released, retry succeeds
+PASS  OOM with nothing cached throws OutOfMemory
+PASS  real cudaMalloc failure -> one retry, then OutOfMemory
+      after 4000 random ops: 372 live, hit rate 95.8%, 91 segments, fragmentation 39.7%
+PASS  random alloc/free on 3 streams: invariants and byte counts hold throughout
+PASS  after freeing everything: 0 allocated, 0 reserved, every cudaMalloc matched by a cudaFree
+PASS  8 threads x 5000 ops, own streams: consistent afterwards
+
+ALL PASSED (16 passed, 0 failed)

@@ -1,0 +1,20 @@
+
+[micro] ns per alloc+free pair (median of 5 runs, after warmup)
+  size                caching  cudaMallocAsync       cudaMalloc
+  512 B                  48.7            338.4         281670.0
+  64 KiB                 47.6            334.4         303833.8
+  4 MiB                  36.1            338.2         325388.4
+  64 MiB                 36.0            334.9        1021495.4
+
+[trace] 16618 ops over 30 steps, peak live 1505.9 MiB
+  backend               ms/step  peak reserved MiB  fragmentation   hit rate
+  caching                 1.253               1784         15.6%      98.4%
+  cudaMallocAsync         0.951               1536         2.00%          -
+  cudaMalloc             65.940                n/a           n/a          -
+
+[threads] million alloc+free pairs per second, all threads together
+  threads           caching  cudaMallocAsync       cudaMalloc
+  1                   6.635            1.840            0.047
+  2                   4.534            0.440            0.126
+  4                   1.660            0.376            0.151
+  8                   0.928            0.303            0.168
