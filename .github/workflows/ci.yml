@@ -1,0 +1,68 @@
+# CPU-only CI. GitHub's hosted runners have no GPU, so this job:
+#   1. compiles every kernel, app and test natively for sm_120 with nvcc (the toolkit
+#      needs no GPU to compile), and checks the build is native rather than PTX-only;
+#   2. re-runs the stdlib-only analysis scripts on the committed measurements and fails
+#      if any committed table or plot no longer matches its data.
+# The GPU tests (ctest: GEMM, ops, allocator; compute-sanitizer) run locally:
+# see README "Build and run" and scripts/run_m6.sh.
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    env:
+      CUDA_VER: "13-3"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install CUDA toolkit (compiler and headers only, no driver)
+        run: |
+          wget -q https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-keyring_1.1-1_all.deb
+          sudo dpkg -i cuda-keyring_1.1-1_all.deb
+          sudo apt-get update -q
+          sudo apt-get install -y --no-install-recommends \
+            cuda-nvcc-$CUDA_VER cuda-cudart-dev-$CUDA_VER cuda-nvml-dev-$CUDA_VER \
+            libcublas-dev-$CUDA_VER cuda-cuobjdump-$CUDA_VER
+          echo "/usr/local/cuda/bin" >> "$GITHUB_PATH"
+
+      - name: Configure
+        run: cmake -S . -B build -DCMAKE_CUDA_COMPILER=/usr/local/cuda/bin/nvcc
+
+      - name: Build
+        run: cmake --build build -j "$(nproc)"
+
+      - name: Check the build is native sm_120 (the M5 bug)
+        run: |
+          grep -q 'code=\[compute_120,sm_120\]' build/CMakeFiles/joules_core.dir/flags.make
+          cuobjdump --list-elf build/test_ops | grep -q sm_120
+          echo "native sm_120 cubins present"
+
+      - name: List the GPU tests (not run here)
+        run: ctest --test-dir build -N
+
+  analysis:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate tables and plots from committed data
+        run: |
+          python scripts/m4_regret.py
+          python scripts/plot_m4.py
+          python scripts/m5_modes.py
+          python scripts/plot_roofline.py
+          python scripts/plot_pareto.py results/tune_all_4096x4096x4096_max.csv -o results/m3_pareto_4096_max.svg
+          python scripts/plot_m3b.py
+
+      - name: Fail if any committed result is stale
+        run: git diff --exit-code -- results/
