@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" font-family="system-ui, sans-serif" font-size="12"><rect width="100%" height="100%" fill="white"/>
+<text x="70" y="28" font-size="16" font-weight="600">GEMM 4096³ FP32 across power modes (RTX 5070 Ti, SM clock locks + power limit)</text>
+<text x="80" y="56" font-size="14" font-weight="600">Energy efficiency (higher is better)</text>
+<line x1="80" y1="400.0" x2="510" y2="400.0" stroke="#eee"/>
+<text x="74" y="404.0" text-anchor="end" fill="#555">0</text>
+<line x1="80" y1="344.1" x2="510" y2="344.1" stroke="#eee"/>
+<text x="74" y="348.1" text-anchor="end" fill="#555">25</text>
+<line x1="80" y1="288.2" x2="510" y2="288.2" stroke="#eee"/>
+<text x="74" y="292.2" text-anchor="end" fill="#555">50</text>
+<line x1="80" y1="232.3" x2="510" y2="232.3" stroke="#eee"/>
+<text x="74" y="236.3" text-anchor="end" fill="#555">75</text>
+<line x1="80" y1="176.5" x2="510" y2="176.5" stroke="#eee"/>
+<text x="74" y="180.5" text-anchor="end" fill="#555">100</text>
+<line x1="80" y1="120.6" x2="510" y2="120.6" stroke="#eee"/>
+<text x="74" y="124.6" text-anchor="end" fill="#555">125</text>
+<rect x="80" y="70" width="430" height="330" fill="none" stroke="#999"/>
+<text x="115.8" y="416" text-anchor="middle">max</text>
+<text x="115.8" y="430" text-anchor="middle" fill="#777" font-size="10">2512 MHz, 300 W</text>
+<text x="187.5" y="416" text-anchor="middle">pl250</text>
+<text x="187.5" y="430" text-anchor="middle" fill="#777" font-size="10">2340 MHz, 250 W</text>
+<text x="259.2" y="416" text-anchor="middle">c2000</text>
+<text x="259.2" y="430" text-anchor="middle" fill="#777" font-size="10">1980 MHz, 170 W</text>
+<text x="330.8" y="416" text-anchor="middle">c1500</text>
+<text x="330.8" y="430" text-anchor="middle" fill="#777" font-size="10">1485 MHz, 128 W</text>
+<text x="402.5" y="416" text-anchor="middle">c1000</text>
+<text x="402.5" y="430" text-anchor="middle" fill="#777" font-size="10">997 MHz, 92 W</text>
+<text x="474.2" y="416" text-anchor="middle">c600</text>
+<text x="474.2" y="430" text-anchor="middle" fill="#777" font-size="10">600 MHz, 66 W</text>
+<text transform="translate(35,235.0) rotate(-90)" text-anchor="middle">GFLOP/J (board total)</text>
+<polyline points="115.8,199.4 187.5,177.1 259.2,139.0 330.8,132.1 402.5,144.6 474.2,180.9" fill="none" stroke="#d65a2a" stroke-width="2"/>
+<circle cx="115.8" cy="199.4" r="3.5" fill="#d65a2a"/>
+<circle cx="187.5" cy="177.1" r="3.5" fill="#d65a2a"/>
+<circle cx="259.2" cy="139.0" r="3.5" fill="#d65a2a"/>
+<circle cx="330.8" cy="132.1" r="3.5" fill="#d65a2a"/>
+<circle cx="402.5" cy="144.6" r="3.5" fill="#d65a2a"/>
+<circle cx="474.2" cy="180.9" r="3.5" fill="#d65a2a"/>
+<polyline points="115.8,199.4 187.5,177.1 259.2,153.0 330.8,151.3 402.5,154.1 474.2,191.7" fill="none" stroke="#2a78d6" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="115.8" cy="199.4" r="3.5" fill="#2a78d6"/>
+<circle cx="187.5" cy="177.1" r="3.5" fill="#2a78d6"/>
+<circle cx="259.2" cy="153.0" r="3.5" fill="#2a78d6"/>
+<circle cx="330.8" cy="151.3" r="3.5" fill="#2a78d6"/>
+<circle cx="402.5" cy="154.1" r="3.5" fill="#2a78d6"/>
+<circle cx="474.2" cy="191.7" r="3.5" fill="#2a78d6"/>
+<polyline points="115.8,166.0 187.5,139.7 259.2,107.0 330.8,100.0 402.5,112.0 474.2,159.9" fill="none" stroke="#222222" stroke-width="2"/>
+<circle cx="115.8" cy="166.0" r="3.5" fill="#222222"/>
+<circle cx="187.5" cy="139.7" r="3.5" fill="#222222"/>
+<circle cx="259.2" cy="107.0" r="3.5" fill="#222222"/>
+<circle cx="330.8" cy="100.0" r="3.5" fill="#222222"/>
+<circle cx="402.5" cy="112.0" r="3.5" fill="#222222"/>
+<circle cx="474.2" cy="159.9" r="3.5" fill="#222222"/>
+<polyline points="115.8,220.0 187.5,198.5 259.2,163.7 330.8,158.6 402.5,172.0 474.2,206.0" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="115.8" cy="220.0" r="3.5" fill="#8a8a8a"/>
+<circle cx="187.5" cy="198.5" r="3.5" fill="#8a8a8a"/>
+<circle cx="259.2" cy="163.7" r="3.5" fill="#8a8a8a"/>
+<circle cx="330.8" cy="158.6" r="3.5" fill="#8a8a8a"/>
+<circle cx="402.5" cy="172.0" r="3.5" fill="#8a8a8a"/>
+<circle cx="474.2" cy="206.0" r="3.5" fill="#8a8a8a"/>
+<text x="620" y="56" font-size="14" font-weight="600">Throughput</text>
+<line x1="620" y1="400.0" x2="1050" y2="400.0" stroke="#eee"/>
+<text x="614" y="404.0" text-anchor="end" fill="#555">0</text>
+<line x1="620" y1="304.5" x2="1050" y2="304.5" stroke="#eee"/>
+<text x="614" y="308.5" text-anchor="end" fill="#555">10000</text>
+<line x1="620" y1="209.0" x2="1050" y2="209.0" stroke="#eee"/>
+<text x="614" y="213.0" text-anchor="end" fill="#555">20000</text>
+<line x1="620" y1="113.4" x2="1050" y2="113.4" stroke="#eee"/>
+<text x="614" y="117.4" text-anchor="end" fill="#555">30000</text>
+<rect x="620" y="70" width="430" height="330" fill="none" stroke="#999"/>
+<text x="655.8" y="416" text-anchor="middle">max</text>
+<text x="655.8" y="430" text-anchor="middle" fill="#777" font-size="10">2512 MHz, 300 W</text>
+<text x="727.5" y="416" text-anchor="middle">pl250</text>
+<text x="727.5" y="430" text-anchor="middle" fill="#777" font-size="10">2340 MHz, 250 W</text>
+<text x="799.2" y="416" text-anchor="middle">c2000</text>
+<text x="799.2" y="430" text-anchor="middle" fill="#777" font-size="10">1980 MHz, 170 W</text>
+<text x="870.8" y="416" text-anchor="middle">c1500</text>
+<text x="870.8" y="430" text-anchor="middle" fill="#777" font-size="10">1485 MHz, 128 W</text>
+<text x="942.5" y="416" text-anchor="middle">c1000</text>
+<text x="942.5" y="430" text-anchor="middle" fill="#777" font-size="10">997 MHz, 92 W</text>
+<text x="1014.2" y="416" text-anchor="middle">c600</text>
+<text x="1014.2" y="430" text-anchor="middle" fill="#777" font-size="10">600 MHz, 66 W</text>
+<text transform="translate(575,235.0) rotate(-90)" text-anchor="middle">GFLOP/s</text>
+<polyline points="655.8,142.8 727.5,161.9 799.2,210.4 870.8,253.1 942.5,299.4 1014.2,338.5" fill="none" stroke="#d65a2a" stroke-width="2"/>
+<circle cx="655.8" cy="142.8" r="3.5" fill="#d65a2a"/>
+<circle cx="727.5" cy="161.9" r="3.5" fill="#d65a2a"/>
+<circle cx="799.2" cy="210.4" r="3.5" fill="#d65a2a"/>
+<circle cx="870.8" cy="253.1" r="3.5" fill="#d65a2a"/>
+<circle cx="942.5" cy="299.4" r="3.5" fill="#d65a2a"/>
+<circle cx="1014.2" cy="338.5" r="3.5" fill="#d65a2a"/>
+<polyline points="655.8,142.8 727.5,161.9 799.2,194.1 870.8,245.8 942.5,296.3 1014.2,337.7" fill="none" stroke="#2a78d6" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="655.8" cy="142.8" r="3.5" fill="#2a78d6"/>
+<circle cx="727.5" cy="161.9" r="3.5" fill="#2a78d6"/>
+<circle cx="799.2" cy="194.1" r="3.5" fill="#2a78d6"/>
+<circle cx="870.8" cy="245.8" r="3.5" fill="#2a78d6"/>
+<circle cx="942.5" cy="296.3" r="3.5" fill="#2a78d6"/>
+<circle cx="1014.2" cy="337.7" r="3.5" fill="#2a78d6"/>
+<polyline points="655.8,100.0 727.5,121.9 799.2,164.5 870.8,222.1 942.5,279.9 1014.2,329.1" fill="none" stroke="#222222" stroke-width="2"/>
+<circle cx="655.8" cy="100.0" r="3.5" fill="#222222"/>
+<circle cx="727.5" cy="121.9" r="3.5" fill="#222222"/>
+<circle cx="799.2" cy="164.5" r="3.5" fill="#222222"/>
+<circle cx="870.8" cy="222.1" r="3.5" fill="#222222"/>
+<circle cx="942.5" cy="279.9" r="3.5" fill="#222222"/>
+<circle cx="1014.2" cy="329.1" r="3.5" fill="#222222"/>
+<polyline points="655.8,169.2 727.5,184.8 799.2,218.6 870.8,260.2 942.5,304.7 1014.2,341.9" fill="none" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="655.8" cy="169.2" r="3.5" fill="#8a8a8a"/>
+<circle cx="727.5" cy="184.8" r="3.5" fill="#8a8a8a"/>
+<circle cx="799.2" cy="218.6" r="3.5" fill="#8a8a8a"/>
+<circle cx="870.8" cy="260.2" r="3.5" fill="#8a8a8a"/>
+<circle cx="942.5" cy="304.7" r="3.5" fill="#8a8a8a"/>
+<circle cx="1014.2" cy="341.9" r="3.5" fill="#8a8a8a"/>
+<line x1="80" y1="460" x2="104" y2="460" stroke="#d65a2a" stroke-width="2"/>
+<text x="110" y="464">best config tuned for this mode</text>
+<line x1="330" y1="460" x2="354" y2="460" stroke="#2a78d6" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="360" y="464">max-mode winner, reused</text>
+<line x1="580" y1="460" x2="604" y2="460" stroke="#222222" stroke-width="2"/>
+<text x="610" y="464">cuBLAS</text>
+<line x1="830" y1="460" x2="854" y2="460" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="860" y="464">M2 v5 default tile</text>
+</svg>
