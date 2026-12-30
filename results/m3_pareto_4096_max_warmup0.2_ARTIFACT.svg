@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" font-family="system-ui, sans-serif" font-size="12">
+<rect width="900" height="600" fill="white"/>
+<text x="80" y="28" font-size="16" font-weight="600">BAD screen protocol (0.2 s warmup): power under-read, fake frontier</text>
+<line x1="143.2" y1="50" x2="143.2" y2="540" stroke="#eee"/>
+<text x="143.2" y="558" text-anchor="middle" fill="#555">5</text>
+<line x1="258.1" y1="50" x2="258.1" y2="540" stroke="#eee"/>
+<text x="258.1" y="558" text-anchor="middle" fill="#555">7.5</text>
+<line x1="373.0" y1="50" x2="373.0" y2="540" stroke="#eee"/>
+<text x="373.0" y="558" text-anchor="middle" fill="#555">10</text>
+<line x1="487.9" y1="50" x2="487.9" y2="540" stroke="#eee"/>
+<text x="487.9" y="558" text-anchor="middle" fill="#555">12.5</text>
+<line x1="602.8" y1="50" x2="602.8" y2="540" stroke="#eee"/>
+<text x="602.8" y="558" text-anchor="middle" fill="#555">15</text>
+<line x1="80" y1="521.1" x2="670" y2="521.1" stroke="#eee"/>
+<text x="72" y="525.1" text-anchor="end" fill="#555">1.25</text>
+<line x1="80" y1="436.1" x2="670" y2="436.1" stroke="#eee"/>
+<text x="72" y="440.1" text-anchor="end" fill="#555">1.5</text>
+<line x1="80" y1="351.1" x2="670" y2="351.1" stroke="#eee"/>
+<text x="72" y="355.1" text-anchor="end" fill="#555">1.75</text>
+<line x1="80" y1="266.0" x2="670" y2="266.0" stroke="#eee"/>
+<text x="72" y="270.0" text-anchor="end" fill="#555">2</text>
+<line x1="80" y1="181.0" x2="670" y2="181.0" stroke="#eee"/>
+<text x="72" y="185.0" text-anchor="end" fill="#555">2.25</text>
+<line x1="80" y1="96.0" x2="670" y2="96.0" stroke="#eee"/>
+<text x="72" y="100.0" text-anchor="end" fill="#555">2.5</text>
+<rect x="80" y="50" width="590" height="490" fill="none" stroke="#999"/>
+<text x="375.0" y="582" text-anchor="middle">time per GEMM (ms) — lower is faster</text>
+<text transform="translate(22,295.0) rotate(-90)" text-anchor="middle">energy per GEMM (J, board total) — lower is better</text>
+<circle cx="212.7" cy="282.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.3" opacity="1"><title>gemm_v5_128x256x32_8x8: 6.513 ms, 1.952 J, 300 W (confirm)</title></circle>
+<circle cx="153.9" cy="412.2" r="5" fill="#d65a2a" stroke="#d65a2a" stroke-width="1.3" opacity="1"><title>gemm_v5b_64x128x16_8x8_g8: 5.233 ms, 1.570 J, 300 W (confirm)</title></circle>
+<circle cx="144.2" cy="433.7" r="5" fill="#d65a2a" stroke="#d65a2a" stroke-width="1.3" opacity="1"><title>gemm_v5b_128x128x8_8x8_g8: 5.023 ms, 1.507 J, 300 W (confirm)</title></circle>
+<circle cx="179.3" cy="356.4" r="5" fill="#d65a2a" stroke="#d65a2a" stroke-width="1.3" opacity="1"><title>gemm_v5b_128x128x32_4x8_g8: 5.786 ms, 1.734 J, 300 W (confirm)</title></circle>
+<circle cx="154.8" cy="410.4" r="5" fill="#d65a2a" stroke="#d65a2a" stroke-width="1.3" opacity="1"><title>gemm_v5b_128x256x16_8x8_g8: 5.252 ms, 1.575 J, 300 W (confirm)</title></circle>
+<circle cx="192.1" cy="327.5" r="5" fill="#d65a2a" stroke="#d65a2a" stroke-width="1.3" opacity="1"><title>gemm_v5b_256x128x32_8x8_g8: 6.064 ms, 1.819 J, 300 W (confirm)</title></circle>
+<circle cx="154.2" cy="411.5" r="5" fill="#d65a2a" stroke="#d65a2a" stroke-width="1.3" opacity="1"><title>gemm_v5b_128x128x8_8x8_g1: 5.241 ms, 1.572 J, 300 W (confirm)</title></circle>
+<circle cx="368.5" cy="186.7" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x64x8_4x4: 9.904 ms, 2.233 J, 225 W (screen)</title></circle>
+<circle cx="300.7" cy="83.8" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x64x8_4x8: 8.428 ms, 2.536 J, 302 W (screen)</title></circle>
+<circle cx="234.3" cy="304.2" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x64x8_8x4: 6.983 ms, 1.888 J, 270 W (screen)</title></circle>
+<circle cx="488.9" cy="305.2" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x64x8_8x8: 12.522 ms, 1.885 J, 150 W (screen)</title></circle>
+<circle cx="265.1" cy="208.6" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x64x16_4x4: 7.652 ms, 2.169 J, 283 W (screen)</title></circle>
+<circle cx="321.5" cy="252.7" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x64x16_4x8: 8.880 ms, 2.039 J, 230 W (screen)</title></circle>
+<circle cx="224.0" cy="314.6" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x64x16_8x4: 6.758 ms, 1.857 J, 275 W (screen)</title></circle>
+<circle cx="272.9" cy="380.9" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x64x16_8x8: 7.823 ms, 1.662 J, 212 W (screen)</title></circle>
+<circle cx="260.9" cy="174.5" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x64x32_4x4: 7.561 ms, 2.269 J, 300 W (screen)</title></circle>
+<circle cx="315.4" cy="115.2" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x64x32_4x8: 8.747 ms, 2.444 J, 279 W (screen)</title></circle>
+<circle cx="214.8" cy="278.2" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x64x32_8x4: 6.558 ms, 1.964 J, 300 W (screen)</title></circle>
+<circle cx="218.7" cy="329.8" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x64x32_8x8: 6.642 ms, 1.813 J, 273 W (screen)</title></circle>
+<circle cx="421.9" cy="191.5" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x128x8_4x4: 11.065 ms, 2.219 J, 200 W (screen)</title></circle>
+<circle cx="467.4" cy="234.7" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x128x8_4x8: 12.054 ms, 2.092 J, 173 W (screen)</title></circle>
+<circle cx="368.0" cy="253.4" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x128x8_8x4: 9.891 ms, 2.037 J, 206 W (screen)</title></circle>
+<circle cx="390.7" cy="281.8" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x128x8_8x8: 10.387 ms, 1.954 J, 188 W (screen)</title></circle>
+<circle cx="273.0" cy="273.9" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x128x16_4x4: 7.826 ms, 1.977 J, 252 W (screen)</title></circle>
+<circle cx="407.3" cy="254.6" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x128x16_4x8: 10.747 ms, 2.034 J, 189 W (screen)</title></circle>
+<circle cx="274.3" cy="160.3" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x128x16_8x4: 7.853 ms, 2.311 J, 294 W (screen)</title></circle>
+<circle cx="310.2" cy="346.3" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x128x16_8x8: 8.634 ms, 1.764 J, 204 W (screen)</title></circle>
+<circle cx="229.2" cy="243.2" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x128x32_4x4: 6.872 ms, 2.067 J, 300 W (screen)</title></circle>
+<circle cx="296.8" cy="288.5" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x128x32_4x8: 8.342 ms, 1.934 J, 232 W (screen)</title></circle>
+<circle cx="181.4" cy="347.4" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x128x32_8x4: 5.832 ms, 1.761 J, 302 W (screen)</title></circle>
+<circle cx="250.4" cy="377.3" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x128x32_8x8: 7.333 ms, 1.673 J, 228 W (screen)</title></circle>
+<circle cx="588.5" cy="178.5" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x256x8_4x8: 14.689 ms, 2.257 J, 154 W (screen)</title></circle>
+<circle cx="496.2" cy="328.2" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x256x8_8x4: 12.682 ms, 1.817 J, 143 W (screen)</title></circle>
+<circle cx="601.2" cy="269.2" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x256x8_8x8: 14.965 ms, 1.991 J, 133 W (screen)</title></circle>
+<circle cx="500.5" cy="250.5" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x256x16_4x8: 12.775 ms, 2.046 J, 160 W (screen)</title></circle>
+<circle cx="436.8" cy="294.8" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x256x16_8x4: 11.388 ms, 1.916 J, 168 W (screen)</title></circle>
+<circle cx="332.5" cy="358.8" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x256x16_8x8: 9.120 ms, 1.727 J, 189 W (screen)</title></circle>
+<circle cx="377.6" cy="260.4" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x256x32_4x8: 10.100 ms, 2.017 J, 200 W (screen)</title></circle>
+<circle cx="270.8" cy="365.4" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x256x32_8x4: 7.776 ms, 1.708 J, 219 W (screen)</title></circle>
+<circle cx="184.5" cy="414.5" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_64x256x32_8x8: 5.899 ms, 1.563 J, 265 W (screen)</title></circle>
+<circle cx="434.6" cy="157.8" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x64x8_4x4: 11.341 ms, 2.318 J, 204 W (screen)</title></circle>
+<circle cx="468.7" cy="198.5" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x64x8_4x8: 12.083 ms, 2.199 J, 182 W (screen)</title></circle>
+<circle cx="370.6" cy="198.5" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x64x8_8x4: 9.949 ms, 2.199 J, 221 W (screen)</title></circle>
+<circle cx="405.7" cy="321.2" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x64x8_8x8: 10.713 ms, 1.838 J, 171 W (screen)</title></circle>
+<circle cx="278.2" cy="245.0" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x64x16_4x4: 7.937 ms, 2.062 J, 260 W (screen)</title></circle>
+<circle cx="378.7" cy="193.5" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x64x16_4x8: 10.124 ms, 2.213 J, 219 W (screen)</title></circle>
+<circle cx="285.8" cy="326.6" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x64x16_8x4: 8.104 ms, 1.822 J, 225 W (screen)</title></circle>
+<circle cx="305.2" cy="354.8" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x64x16_8x8: 8.525 ms, 1.739 J, 204 W (screen)</title></circle>
+<circle cx="272.6" cy="271.2" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x64x32_4x4: 7.817 ms, 1.985 J, 254 W (screen)</title></circle>
+<circle cx="334.7" cy="215.3" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x64x32_4x8: 9.167 ms, 2.149 J, 234 W (screen)</title></circle>
+<circle cx="209.9" cy="293.3" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x64x32_8x4: 6.453 ms, 1.920 J, 297 W (screen)</title></circle>
+<circle cx="272.0" cy="389.2" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x64x32_8x8: 7.803 ms, 1.638 J, 210 W (screen)</title></circle>
+<circle cx="597.6" cy="226.6" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x128x8_4x8: 14.888 ms, 2.116 J, 142 W (screen)</title></circle>
+<circle cx="497.4" cy="323.0" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x128x8_8x4: 12.708 ms, 1.833 J, 144 W (screen)</title></circle>
+<circle cx="473.5" cy="289.1" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x128x8_8x8: 12.188 ms, 1.932 J, 158 W (screen)</title></circle>
+<circle cx="469.8" cy="343.0" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x128x16_4x8: 12.107 ms, 1.774 J, 146 W (screen)</title></circle>
+<circle cx="375.8" cy="337.3" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x128x16_8x4: 10.061 ms, 1.791 J, 178 W (screen)</title></circle>
+<circle cx="436.7" cy="355.8" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x128x16_8x8: 11.386 ms, 1.736 J, 152 W (screen)</title></circle>
+<circle cx="407.1" cy="300.2" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x128x32_4x8: 10.743 ms, 1.900 J, 177 W (screen)</title></circle>
+<circle cx="269.0" cy="162.8" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x128x32_8x4: 7.738 ms, 2.303 J, 298 W (screen)</title></circle>
+<circle cx="226.6" cy="246.5" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x128x32_8x8: 6.816 ms, 2.057 J, 301 W (screen)</title></circle>
+<circle cx="333.0" cy="400.9" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x256x8_8x8: 9.130 ms, 1.604 J, 176 W (screen)</title></circle>
+<circle cx="285.5" cy="405.1" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_128x256x16_8x8: 8.097 ms, 1.591 J, 196 W (screen)</title></circle>
+<circle cx="638.4" cy="208.2" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_256x64x8_4x8: 15.775 ms, 2.170 J, 137 W (screen)</title></circle>
+<circle cx="510.5" cy="248.8" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_256x64x8_8x4: 12.993 ms, 2.051 J, 158 W (screen)</title></circle>
+<circle cx="606.4" cy="243.3" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_256x64x8_8x8: 15.079 ms, 2.067 J, 137 W (screen)</title></circle>
+<circle cx="524.4" cy="281.9" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_256x64x16_4x8: 13.295 ms, 1.953 J, 147 W (screen)</title></circle>
+<circle cx="455.5" cy="277.3" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_256x64x16_8x4: 11.796 ms, 1.967 J, 167 W (screen)</title></circle>
+<circle cx="341.7" cy="365.5" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_256x64x16_8x8: 9.320 ms, 1.708 J, 183 W (screen)</title></circle>
+<circle cx="387.3" cy="240.1" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_256x64x32_4x8: 10.313 ms, 2.076 J, 201 W (screen)</title></circle>
+<circle cx="295.2" cy="338.2" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_256x64x32_8x4: 8.308 ms, 1.788 J, 215 W (screen)</title></circle>
+<circle cx="232.1" cy="409.3" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_256x64x32_8x8: 6.935 ms, 1.579 J, 228 W (screen)</title></circle>
+<circle cx="331.1" cy="371.0" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_256x128x8_8x8: 9.089 ms, 1.691 J, 186 W (screen)</title></circle>
+<circle cx="293.2" cy="419.7" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_256x128x16_8x8: 8.263 ms, 1.548 J, 187 W (screen)</title></circle>
+<circle cx="245.8" cy="434.1" r="3.5" fill="white" stroke="#2a78d6" stroke-width="1.3" opacity="0.75"><title>gemm_v5_256x128x32_8x8: 7.234 ms, 1.506 J, 208 W (screen)</title></circle>
+<circle cx="189.3" cy="329.7" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x64x8_4x8_g8: 6.004 ms, 1.813 J, 302 W (screen)</title></circle>
+<circle cx="177.5" cy="356.1" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x64x8_8x4_g8: 5.748 ms, 1.735 J, 302 W (screen)</title></circle>
+<circle cx="168.0" cy="379.6" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x64x8_8x8_g8: 5.540 ms, 1.666 J, 301 W (screen)</title></circle>
+<circle cx="211.0" cy="274.3" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x64x16_4x4_g8: 6.476 ms, 1.976 J, 301 W (screen)</title></circle>
+<circle cx="174.5" cy="361.1" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x64x16_4x8_g8: 5.682 ms, 1.721 J, 303 W (screen)</title></circle>
+<circle cx="163.8" cy="383.6" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x64x16_8x4_g8: 5.449 ms, 1.654 J, 303 W (screen)</title></circle>
+<circle cx="204.6" cy="376.0" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x64x16_8x8_g8: 6.336 ms, 1.677 J, 264 W (screen)</title></circle>
+<circle cx="222.2" cy="298.5" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x64x32_4x4_g8: 6.721 ms, 1.905 J, 283 W (screen)</title></circle>
+<circle cx="210.2" cy="361.3" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x64x32_4x8_g8: 6.459 ms, 1.720 J, 266 W (screen)</title></circle>
+<circle cx="208.2" cy="368.8" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x64x32_8x4_g8: 6.416 ms, 1.698 J, 264 W (screen)</title></circle>
+<circle cx="251.3" cy="209.5" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x64x32_8x8_g8: 7.353 ms, 2.166 J, 295 W (screen)</title></circle>
+<circle cx="170.0" cy="381.9" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x128x8_8x8_g8: 5.584 ms, 1.659 J, 297 W (screen)</title></circle>
+<circle cx="190.1" cy="398.7" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x128x16_4x8_g8: 6.021 ms, 1.610 J, 267 W (screen)</title></circle>
+<circle cx="155.1" cy="408.6" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x128x16_8x4_g8: 5.260 ms, 1.581 J, 300 W (screen)</title></circle>
+<circle cx="199.7" cy="310.3" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x128x32_4x4_g8: 6.229 ms, 1.870 J, 300 W (screen)</title></circle>
+<circle cx="185.5" cy="375.0" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x128x32_4x8_g8: 5.921 ms, 1.680 J, 284 W (screen)</title></circle>
+<circle cx="177.9" cy="357.0" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x128x32_8x4_g8: 5.756 ms, 1.732 J, 300 W (screen)</title></circle>
+<circle cx="192.0" cy="420.4" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x128x32_8x8_g8: 6.062 ms, 1.546 J, 255 W (screen)</title></circle>
+<circle cx="220.9" cy="443.5" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x256x16_8x8_g8: 6.691 ms, 1.478 J, 221 W (screen)</title></circle>
+<circle cx="234.3" cy="382.6" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x256x32_4x8_g8: 6.982 ms, 1.657 J, 237 W (screen)</title></circle>
+<circle cx="235.2" cy="399.0" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x256x32_8x4_g8: 7.002 ms, 1.609 J, 230 W (screen)</title></circle>
+<circle cx="239.0" cy="421.9" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_64x256x32_8x8_g8: 7.085 ms, 1.542 J, 217 W (screen)</title></circle>
+<circle cx="165.0" cy="387.9" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x64x8_8x8_g8: 5.475 ms, 1.642 J, 300 W (screen)</title></circle>
+<circle cx="191.0" cy="392.6" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x64x16_4x8_g8: 6.040 ms, 1.628 J, 269 W (screen)</title></circle>
+<circle cx="161.8" cy="393.7" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x64x16_8x4_g8: 5.405 ms, 1.625 J, 300 W (screen)</title></circle>
+<circle cx="157.3" cy="402.8" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x64x16_8x8_g8: 5.307 ms, 1.598 J, 301 W (screen)</title></circle>
+<circle cx="223.7" cy="364.3" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x64x32_4x4_g8: 6.751 ms, 1.711 J, 253 W (screen)</title></circle>
+<circle cx="256.7" cy="374.2" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x64x32_4x8_g8: 7.470 ms, 1.682 J, 225 W (screen)</title></circle>
+<circle cx="244.3" cy="379.6" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x64x32_8x4_g8: 7.200 ms, 1.666 J, 231 W (screen)</title></circle>
+<circle cx="197.9" cy="411.8" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x64x32_8x8_g8: 6.190 ms, 1.571 J, 254 W (screen)</title></circle>
+<circle cx="222.5" cy="416.1" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x128x16_4x8_g8: 6.727 ms, 1.559 J, 232 W (screen)</title></circle>
+<circle cx="193.6" cy="322.2" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x128x16_8x4_g8: 6.098 ms, 1.835 J, 300 W (screen)</title></circle>
+<circle cx="156.7" cy="404.6" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x128x16_8x8_g8: 5.294 ms, 1.593 J, 300 W (screen)</title></circle>
+<circle cx="163.9" cy="425.1" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x128x32_8x4_g8: 5.451 ms, 1.532 J, 281 W (screen)</title></circle>
+<circle cx="180.2" cy="396.9" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x128x32_8x8_g8: 5.805 ms, 1.615 J, 278 W (screen)</title></circle>
+<circle cx="207.8" cy="454.9" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x256x32_8x8_g8: 6.406 ms, 1.445 J, 225 W (screen)</title></circle>
+<circle cx="207.3" cy="373.9" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_256x64x16_8x8_g8: 6.396 ms, 1.683 J, 263 W (screen)</title></circle>
+<circle cx="196.3" cy="317.6" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_256x64x32_4x8_g8: 6.155 ms, 1.849 J, 300 W (screen)</title></circle>
+<circle cx="181.2" cy="350.8" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_256x64x32_8x4_g8: 5.826 ms, 1.751 J, 300 W (screen)</title></circle>
+<circle cx="204.4" cy="419.7" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_256x64x32_8x8_g8: 6.332 ms, 1.548 J, 244 W (screen)</title></circle>
+<circle cx="190.8" cy="439.0" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_256x128x16_8x8_g8: 6.036 ms, 1.491 J, 247 W (screen)</title></circle>
+<circle cx="164.7" cy="432.7" r="3.5" fill="white" stroke="#d65a2a" stroke-width="1.3" opacity="0.75"><title>gemm_v5b_128x128x16_8x8_g1: 5.468 ms, 1.510 J, 276 W (screen)</title></circle>
+<text x="152.2" y="425.7" font-weight="600">v5b_128x128x8_8x8_g8 (fastest, least energy, best EDP)</text>
+<rect x="444.3" y="154.0" width="10" height="10" fill="#222222"><title>gemm_v5: 11.661 ms, 2.315 J</title></rect>
+<text x="458.3" y="163.0" fill="#222222">v5 (M2 default)</text>
+<rect x="106.6" y="501.2" width="10" height="10" fill="#222222"><title>cublas: 4.313 ms, 1.294 J</title></rect>
+<text x="120.6" y="510.2" fill="#222222">cuBLAS</text>
+<circle cx="696" cy="60" r="5" fill="#2a78d6" stroke="#2a78d6"/>
+<text x="710" y="64">v5 config (confirmed)</text>
+<circle cx="696" cy="82" r="5" fill="#d65a2a" stroke="#d65a2a"/>
+<text x="710" y="86">v5b config (confirmed)</text>
+<circle cx="696" cy="104" r="5" fill="white" stroke="#777"/>
+<text x="710" y="108">screened only (short protocol)</text>
+<rect x="691" y="121" width="10" height="10" fill="#222222"/>
+<text x="710" y="130">baseline</text>
+<line x1="688" y1="148" x2="704" y2="148" stroke="#111" stroke-dasharray="5 3" stroke-width="1.5"/>
+<text x="710" y="152">Pareto frontier</text>
+<text x="690" y="184" fill="#666" font-size="11">Up-right = worse on both axes.</text>
+</svg>
