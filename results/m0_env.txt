@@ -1,0 +1,40 @@
+== CUDA device 0 ==
+  name                         NVIDIA GeForce RTX 5070 Ti
+  compute capability           12.0
+  CUDA runtime / driver        13030 / 13050
+  SMs                          70
+  global memory                15.89 GiB
+  memory bus width             256 bits
+  L2 cache                     48.0 MiB
+  shared mem / block           48 KiB (opt-in max 99 KiB)
+  shared mem / SM              100 KiB
+  registers / block, / SM      65536 / 65536
+  max threads / SM             1536
+
+== NVML ==
+  name                         NVIDIA GeForce RTX 5070 Ti
+  uuid                         GPU-6b7e82bd-f6ec-1548-60ca-e65b63df9d60
+  driver                       621.24
+  instantaneous power field    yes
+  total energy counter         yes
+  power now                    55.7 W
+  power limit range            250 .. 300 W
+  default power limit          300 W
+  max SM clock                 3090 MHz
+  max mem clock                14001 MHz
+  SM clock now                 2145.0 MHz
+  mem clock now                7001.0 MHz
+  temperature                  34.0 C
+  enforced power limit         300.0 W
+  clock event reasons          0x400
+
+== Idle power (5 s) ==
+  from power samples           58.05 W (502 samples)
+  from energy counter          367.36 W  (counter/samples = 6.33 -> UNRELIABLE, use samples)
+
+== Reading update period under load (3 s) ==
+  power reading changes every  ~99.9 ms
+  energy counter changes every ~99.9 ms
+  avg power under load         144.3 W
+    (energy counter says)      512.1 W
+  -> recommended --min-trial-s >= 2.00 (>= 20 update periods)

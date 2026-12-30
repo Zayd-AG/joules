@@ -1,0 +1,5 @@
+# Keep LF everywhere: the shell scripts run inside WSL, and CI diffs regenerated results
+# byte for byte. (Overrides a global core.autocrlf=true.)
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.svg text eol=lf

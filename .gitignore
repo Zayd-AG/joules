@@ -1,0 +1,30 @@
+# Build trees (CMake): build/, build_m6/, build_sm75/, any build-*
+build/
+build_*/
+build-*/
+*.o
+*.obj
+*.a
+*.so
+*.exe
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Profiler and tool output that is regenerated, not kept
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+*.sqlite
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local Claude Code settings
+.claude/settings.local.json
